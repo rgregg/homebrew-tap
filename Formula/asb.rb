@@ -1,28 +1,28 @@
 class Asb < Formula
   desc "Command line for the agent secret broker: use credentials without ever seeing them"
   homepage "https://github.com/rgregg/agent-secret-broker"
-  version "0.11.0"
+  version "0.12.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/rgregg/agent-secret-broker/releases/download/v0.11.0/asb-macos-arm64.tar.gz"
-      sha256 "0069b5c9dc8fbe9b982a505e9d68d21a1acc43748afb4a66794c419dde0e4a83"
+      url "https://github.com/rgregg/agent-secret-broker/releases/download/v0.12.0/asb-macos-arm64.tar.gz"
+      sha256 "d28e12e471736f15ec3531f24a8ab1a2043c47bacea163b06fe0954e13e632ba"
     end
     on_intel do
-      url "https://github.com/rgregg/agent-secret-broker/releases/download/v0.11.0/asb-macos-amd64.tar.gz"
-      sha256 "3d39ab98e698801c2b0d1998e501a5a128636d956822c15e58f8e270e279d74d"
+      url "https://github.com/rgregg/agent-secret-broker/releases/download/v0.12.0/asb-macos-amd64.tar.gz"
+      sha256 "b4713d9d7c77afb4850aa15534af50c6cdd099221276c8704dfc5fd17d57abae"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rgregg/agent-secret-broker/releases/download/v0.11.0/asb-linux-arm64.tar.gz"
-      sha256 "f9d2d832de380af4a6f0f9118503346eb4128b091a255e318ac53731b17c7702"
+      url "https://github.com/rgregg/agent-secret-broker/releases/download/v0.12.0/asb-linux-arm64.tar.gz"
+      sha256 "c27e4e0ed042f2a3f906ae2b40ad2e4a965a4e7d7f8c8727b9b00e51900237ad"
     end
     on_intel do
-      url "https://github.com/rgregg/agent-secret-broker/releases/download/v0.11.0/asb-linux-amd64.tar.gz"
-      sha256 "7aaad6ae53f5f535db1bd96f0146face21b7ba9b45cc046a28cbacd35c48c9a9"
+      url "https://github.com/rgregg/agent-secret-broker/releases/download/v0.12.0/asb-linux-amd64.tar.gz"
+      sha256 "6579ff849b009e676a900af44014d0b47f092009eae571a287fb392d2f334fb7"
     end
   end
 
